@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add New User</title>
+</head>
+<body>
+      <style>
+    *{
+        text-align: center;
+        margin: auto;
+        margin-top: 10px;
+        flex-direction: column;
+    }</style>
+    <form action="/user" method="POST"> Enter new user information:
+    <input type="text" name="username" placeholder="Enter Username">
+        <input type="email" name="email" placeholder="Enter Email">
+        <input type="password" name="password" placeholder="Enter Password">
+        <button type="submit">Add User</button></form>
+    
+</body>
+</html>

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Confirm Delete</title>
+</head>
+<body>
+      <style>
+    *{
+        text-align: center;
+        margin: auto;
+        margin-top: 10px;
+    }</style>
+    <h2>Confirm Deletion</h2>
+    <p>Please enter your email and password to confirm deletion of user: <%= user.username %></p>
+    
+    <form action="/user/<%= user.id %>/delete" method="POST">
+        <label for="email">Email:</label>
+        <input type="email" name="email" id="email" required>
+        <br><br>
+        
+        <label for="password">Password:</label>
+        <input type="password" name="password" id="password" required>
+        <br><br>
+        
+        <button type="submit">Confirm Delete</button>
+    </form>
+</body>
+</html>

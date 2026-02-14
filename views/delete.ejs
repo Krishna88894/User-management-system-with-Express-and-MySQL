@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delete User</title>
+</head>
+<body>
+      <style>
+    *{
+        text-align: center;
+        margin: auto;
+        margin-top: 10px;
+    }</style>
+    <form action="/user/<%= user.id %>/confirm" method="POST">
+    <h2>Are you sure you want to delete this user? with username = <%= user.username %> and email = <%= user.email %></h2>
+    <button type="submit">Yes</button>
+    </form>
+</body>
+</html>
